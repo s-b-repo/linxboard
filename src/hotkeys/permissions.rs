@@ -19,11 +19,10 @@ pub fn check_input_permissions() -> Result<(), String> {
         if path
             .file_name()
             .and_then(|n| n.to_str())
-            .map_or(false, |n| n.starts_with("event"))
+            .is_some_and(|n| n.starts_with("event"))
+            && std::fs::File::open(&path).is_ok()
         {
-            if std::fs::File::open(&path).is_ok() {
-                return Ok(());
-            }
+            return Ok(());
         }
     }
 
