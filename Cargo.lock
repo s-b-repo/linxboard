@@ -2692,6 +2692,7 @@ dependencies = [
  "env_logger",
  "evdev",
  "futures",
+ "gtk",
  "iced",
  "libc",
  "log",

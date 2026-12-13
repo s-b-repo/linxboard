@@ -89,16 +89,11 @@ fn key_name(code: u16) -> &'static str {
     }
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub enum PlayMode {
+    #[default]
     Toggle,
     PushToPlay,
-}
-
-impl Default for PlayMode {
-    fn default() -> Self {
-        Self::Toggle
-    }
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
