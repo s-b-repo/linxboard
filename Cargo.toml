@@ -7,7 +7,7 @@ license = "GPL-3.0"
 
 [dependencies]
 # GUI
-iced = { version = "0.13", features = ["tokio"] }
+iced = { version = "0.14", features = ["tokio"] }
 
 # Audio
 rodio = { version = "0.19", features = ["symphonia-all"] }
