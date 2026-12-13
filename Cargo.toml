@@ -10,7 +10,7 @@ license = "GPL-3.0"
 iced = { version = "0.14", features = ["tokio"] }
 
 # Audio
-rodio = { version = "0.19", features = ["symphonia-all"] }
+rodio = { version = "0.23", features = ["symphonia-all"] }
 
 # Global hotkeys (evdev-based)
 evdev = { version = "0.12", features = ["tokio"] }
