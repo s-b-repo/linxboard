@@ -13,7 +13,7 @@ iced = { version = "0.14", features = ["tokio"] }
 rodio = { version = "0.19", features = ["symphonia-all"] }
 
 # Global hotkeys (evdev-based)
-evdev = { version = "0.12", features = ["tokio"] }
+evdev = { version = "0.13", features = ["tokio"] }
 tokio = { version = "1", features = ["full"] }
 
 # Serialization
